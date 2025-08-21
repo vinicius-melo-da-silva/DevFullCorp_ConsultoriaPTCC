@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Arimo&family=Lastica&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    scroll-behavior: smooth;
+
+}
+
+/* Container principal */
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Vídeo de fundo */
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.back-to-top {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 999;
+    font-size: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 0.5rem 0.75rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-family: 'Archivo Black', sans-serif;
+}
+
+.back-to-top:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    text-decoration: underline;
+}
+
+/* Camada de conteúdo sobre o vídeo */
+.content-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    /* escurece o vídeo para dar contraste */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Menu fixado no topo */
+.nav {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: left;
+    width: 100vw;
+    top: 40px;
+    left: 50px;
+    gap: 30px;
+}
+
+.nav a {
+    font-family: 'Arimo', sans-serif;
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    font-family: 'Arimo', sans-serif;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-top: 3rem;
+}
+
+.sobrenos {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background: #000000;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 0%, rgba(28, 28, 28, 1) 100%);
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    padding: 10rem;
+}
+
+.sobrenos img {
+    width: 20rem;
+}
+
+.sobrenos_conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    gap: 2rem;
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.5rem;
+}
+
+.sobrenos_conteudo_texto {
+    color: white;
+    font-family: 'Arimo', sans-serif;
+    font-size: 1rem;
+}
+
+
+.servicos {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background: #1C1C1C;
+    background: linear-gradient(0deg, rgba(28, 28, 28, 1) 0%, rgba(28, 28, 28, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    padding: 10rem;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.5rem;
+}
+
+.servicos img {
+    height: 25rem;
+}
+
+.servicos_conteudo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+
+}
+
+
+.portifolio {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background: #000000;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 0%, rgba(28, 28, 28, 1) 100%);
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    padding: 10rem;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.5rem;
+}
+
+.portifolio img {
+    height: 17.5rem;
+}
+
+.portifolio_conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.clientes {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background: #1C1C1C;
+    background: linear-gradient(0deg, rgba(28, 28, 28, 1) 0%, rgba(28, 28, 28, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    color: white;
+    font-family: 'Archivo Black', sans-serif;
+    padding: 10rem;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.5rem;
+}
+
+.clientes img {
+    height: 28rem;
+}
+
+.clientes_conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.site-footer {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    background: #000000;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 0%, rgba(28, 28, 28, 1) 100%);
+    color: white;
+    padding: 7rem 10rem;
+    font-family: 'Arimo', sans-serif;
+}
+
+.footer-titulo {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    font-family: 'Archivo Black', sans-serif;
+}
+
+.footer-conteudo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5rem;
+    flex-wrap: wrap;
+}
+
+.footer-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 250px;
+    max-width: 400px;
+}
+
+.footer-coluna h3 {
+    font-family: 'Lastica', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.footer-coluna p,
+.footer-coluna a {
+    font-family: 'Arimo', sans-serif;
+    font-size: 1rem;
+    color: #aaa;
+    text-decoration: none;
+}
+
+.footer-coluna a:hover {
+    text-decoration: underline;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    border: 1px solid #aaa;
+    padding: 0.5rem;
+    width: fit-content;
+}
+
+.footer-social a img {
+    width: 24px;
+    height: 24px;
+    filter: invert(100%);
+}
+
+.footer-copy {
+    margin-top: 3rem;
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 1.5rem;
+    font-size: 0.875rem;
+    color: #777;
+    font-family: 'Arimo', sans-serif;
+}
+
+@media (max-width: 768px) {
+  section.sobrenos,
+  section.servicos,
+  section.portifolio,
+  section.clientes {
+    height: auto;
+    padding: 5rem 2rem;
+  }
+
+  .sobrenos,
+  .servicos,
+  .portifolio,
+  .clientes {
+    flex-direction: column;
+    padding: 3rem 1rem;
+  }
+  
+  .nav {
+    top: 20px;
+    left: 20px;
+    gap: 15px;
+    width: auto;
+    flex-wrap: wrap;
+  }
+
+  .nav a {
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+
+  .back-to-top {
+    font-size: 1.2rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .servicos img {
+    height: 15rem;
+  }
+
+  .portifolio img {
+    height: 12rem;
+  }
+
+  .clientes img {
+    height: 18rem;
+  }
+}
+
+@media (max-width: 480px) {
+  section.sobrenos,
+  section.servicos,
+  section.portifolio,
+  section.clientes {
+    padding: 2rem 1rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    top: 15px;
+    left: 10px;
+  }
+
+  .nav a {
+    margin-left: 0;
+    font-size: 0.85rem;
+  }
+
+  .hero-text h1 {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .hero-text p {
+    font-size: 0.8rem;
+  }
+
+  .back-to-top {
+    font-size: 1rem;
+    padding: 0.2rem 0.4rem;
+  }
+
+  .servicos img,
+  .portifolio img,
+  .clientes img {
+    height: 10rem;
+  }
+}
